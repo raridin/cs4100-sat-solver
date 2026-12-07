@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Summarize every results/<config>/<family>.csv, check that all solvers agree, and draw the figures.
+"""
+WRITTEN BY CLAUDE OPUS
+
+Summarize every results/<config>/<family>.csv, check that all solvers agree, and draw the figures.
 
 Usage:
     python3 analyze.py # writes results/summary.csv and figures/*.png

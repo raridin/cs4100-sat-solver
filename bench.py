@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Benchmark runner: solve every instance in one or more folders, 7 at a time, with a time limit.
+"""
+WRITTEN BY CLAUDE OPUS 
+
+Benchmark runner: solve every instance in one or more folders, 7 at a time, with a time limit.
 
 Each instance runs in its own process, so a slow one can be killed without losing the rest.
 Writes OUT_DIR/<folder name>.csv with the same columns the solvers print.

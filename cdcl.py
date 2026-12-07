@@ -182,10 +182,11 @@ class Solver:
                 since_restart += 1
                 if not self.trail_lim: # conflict with no decisions made, so UNSAT
                     return None
+
                 if not self.learning: # ablation: plain DPLL-style chronological backtracking
                     for q in conflict: # VSIDS still gets a signal from the conflict clause
                         self.bump(abs(q))
-                    self.inc /= DECAY
+                    self.inc /= DECAY # grow the increment 
                     while self.flipped and self.flipped[-1]: # both branches of these levels failed, so undo them
                         self.backjump(len(self.trail_lim) - 1)
                     if not self.trail_lim: # every decision has been tried both ways, so UNSAT
@@ -196,6 +197,7 @@ class Solver:
                     self.flipped.append(True)
                     self.enqueue(-dec, None)
                     continue
+
                 learned, lvl = self.analyze(conflict)
                 self.backjump(lvl) # jump back to where the learned clause becomes unit
                 if len(learned) == 1:
