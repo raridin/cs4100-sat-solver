@@ -21,8 +21,8 @@ random 3-SAT against MiniSat, with ablations of each CDCL component.
 | Phase saving | Pipatsrisawat & Darwiche, SAT 2007 |
 | Defaults (decay 0.95, restart unit 100, polarity False) | MiniSat 2.2 (Eén & Sörensson, SAT 2003) |
 
-My own simplifications: VSIDS picks the next variable with a linear scan
-instead of a heap (fine for 200 variables or fewer), and learned clauses
+My own simplifications: VSIDS picks the next variable with a linear scan  
+instead of a heap, learned clauses  
 are never deleted.
 
 ## Run a solver

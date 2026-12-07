@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Reference baseline: MiniSat 2.2 (Een & Sorensson 2003) through PySAT (Ignatiev, Morgado & Marques-Silva 2018).
+"""Reference baseline: MiniSat 2.2 (Een & Sorensson 2003) through PySAT.
 
-Same command line and CSV output as dpll.py and cdcl.py, so bench.py can run all three.
+Same command line and CSV output as dpll.py and cdcl.py
 
 Usage:
     python3 minisat.py file.cnf # solve one instance
